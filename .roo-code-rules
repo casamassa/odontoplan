@@ -1,0 +1,5 @@
+Antes de realizar qualquer tarefa de codificação:
+1. Leia sempre os documentos na pasta /docs para entender o contexto.
+2. Siga rigorosamente os padrões de camadas (Controller/Service/Repository) definidos no 03-technical-design.md.
+3. Não altere o esquema do banco de dados sem consultar o 02-data-model.md.
+4. Mantenha as respostas da API idênticas ao 04-api-spec.md.
